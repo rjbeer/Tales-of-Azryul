@@ -1,9 +1,13 @@
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
 
 body {
   background-color: white;
   color: black;
   font-family: serif, Verdana;
-  font-size: 1vw;
+  font-size: 1.1em;
+  line-height: 1.5;
   display: flex;
   width: 100vw;
   justify-content: center;
@@ -30,22 +34,27 @@ p {
 
 a {
   display: inline-block;
+  font-size: 1em;
   text-decoration: none;
-  color: black;
+  color: #D6C9AF;
   cursor: pointer;
   transition: transform 0.2s ease;
 }
 
+.nav-link {
+  font-size: 1em;
+}
+
 a:hover {
-  color: blue;
+  color: #04D9FF;
   transform: scale(1.1);
 }
 
-.first {
+.text-container p:first-of-type {
   text-indent: 1.5em; 
 }
 
-.first::first-letter {
+.text-container p:first-of-type::first-letter {
   font-weight: bold;  
   font-size: 1.45em;
 }
@@ -73,7 +82,7 @@ a:hover {
 
 .navbar {
   width: 100%;
-  background-color: #D3D3FF;
+  background-color: #181E4C;
   margin: 0;
 }
 
@@ -89,4 +98,20 @@ a:hover {
   padding: 7px;
   font-size: 1.25rem;
   color: black;
+}
+
+.todo-lists {
+  background-color: #043927;
+  border-radius: 15px;
+  padding-left: 1em;
+  padding-right: 1em;
+  padding-bottom: 1em;
+}
+
+
+
+@media only screen and (max-width: 768px) {
+  a {
+    font-size: .7rem;
+  }
 }
