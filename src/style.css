@@ -45,7 +45,7 @@ a {
   font-size: 1em;
 }
 
-a:hover {
+a.site-link:hover {
   color: #04D9FF;
   transform: scale(1.1);
 }
@@ -113,7 +113,19 @@ a:hover {
   padding-bottom: 1em;
 }
 
+.concept-list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  background-color: #023020;
+  border-radius: 10px;
+}
 
+a.wb-page-nav:hover {
+  color: #F28C28;
+  transform: scale(1.1);
+}
 
 @media only screen and (max-width: 768px) {
   a {
