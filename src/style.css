@@ -2,6 +2,10 @@
    HTML content. To learn how to do something, just try searching Google for questions like
    "how to change link color." */
 
+:root {
+  --in-page-link: #F28C28;
+}
+
 body {
   background-color: white;
   color: black;
@@ -105,6 +109,17 @@ a.site-link:hover {
   color: black;
 }
 
+.quick-link {
+  font-weight: bold;
+  text-decoration: underline;
+  color: white;
+}
+
+.quick-link:hover{
+  color: var(--in-page-link);
+  transform: scale(1.02);
+}
+
 .todo-lists {
   background-color: #043927;
   border-radius: 15px;
@@ -123,7 +138,7 @@ a.site-link:hover {
 }
 
 a.wb-page-nav:hover {
-  color: #F28C28;
+  color: var(--in-page-link);
   transform: scale(1.1);
 }
 
